@@ -17,15 +17,9 @@ public class Main {
         controller.addMember("M1", "Mona", new StudentPolicy());
         controller.addMember("M2", "Omar", new StudentPolicy());
         controller.addMember("M3", "Hala", new FacultyPolicy());
-        controller.addMember("M4", "Youssef", new StudentPolicy());
-        controller.addMember("M5", "Nadia", new FacultyPolicy());
         controller.addItem("B1", "Design Patterns", ItemType.BOOK);
         controller.addItem("B2", "Clean Code", ItemType.BOOK);
-        controller.addItem("B3", "Refactoring", ItemType.BOOK);
-        controller.addItem("B4", "Head First Java", ItemType.BOOK);
         controller.addItem("R1", "English Dictionary", ItemType.REFERENCE);
-        controller.addItem("R2", "World Atlas", ItemType.REFERENCE);
-        controller.showMembers();
         controller.showItems("");
 
         if (view.ask("Run the demo? (y/n)").equals("n")) {
@@ -75,7 +69,6 @@ public class Main {
         controller.showLog();
 
         view.show("\n--- 8. Final state");
-        controller.showMembers();
         controller.showItems("");
         controller.showLoans();
     }
